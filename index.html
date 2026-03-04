@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="index.js"></script>
+</head>
+<body>
+    <style>
+        button{
+            height: 50px;
+            width: 100px;
+            border: solid black 2px;
+        }
+        .box{
+            height: 200px;
+            width: 200px;
+            border: solid black 2px;
+            background-color: lightblue;
+            animation: move 2s infinite;
+        }
+        #box{
+            height: 200px;
+            width: 200px;
+            border: solid black 2px;
+            background-color: lightblue;
+            transition: 0.5s;
+        }
+        @keyframes move {
+            0%{
+                transform: translateX(0);
+            }
+            50%{
+                transform: translateX(500px);
+            }
+           100%{
+                transform: translateX(-50px);
+            } 
+        }
+    </style>
+    <h1 id="title">Hello</h1>
+     <button onclick="changetext()" style="height: 50px ;width: 100px; border: solid black 2px;">CLICK</button>
+    <h1>Js start</h1>
+    <div class="box"></div>
+    <div id="box"></div>
+    <button onclick="box1()">CLICK</button>
+     <button onclick="box2()">close</button>
+    
+
+    <script>
+     let name = "daniyal";
+     let age = 20;
+    console.log("my name is " + name + " and my age is " + age);
+
+    let a = 5;
+    let b = 10;
+
+    console.log("this is sum " + (a+b));
+    console.log("this is minues"+(a-b));
+    
+    let password = "my password is 12345";
+    if( password === 12345){
+        console.log("correct password");
+    } else {
+        console.log("incorrect password");
+    }
+    let score = 30;
+    if( score >=90){
+        console.log ("A+");
+    } else if ( score >=60){
+        console.log("B+");
+    } else if ( score >=50){
+        console.log("C+");
+    }else if ( score >=40){
+            console.log("D+");
+    } else {
+            console.log("fail");
+    }
+ 
+    let x = 10;
+    console.log(x == "10")
+    console.log(x === "10")
+
+    let age1 =2;
+    let hascnic = true;
+
+    if( age1 >= 18 && hascnic == true){
+        console.log("vote de sakta ho");
+    } 
+    else {
+        console.log("vote nahi de sakta");
+    }
+    
+
+    function changetext(){
+        document.getElementById("title").innerText = "Welcome to js world";
+        document.getElementById("title").style.border = "solid red 2px";
+        document.getElementById("title").style.height = "100px";
+        document.getElementById("title").style.width = "300px";
+    }
+    function box1() {
+        document.getElementById("box").style.transform = "translateX(500px)";
+        
+    }
+    function box2() {
+        document.getElementById("box").style.transform = "translateX(-100px)";
+
+        
+    }
+        
+    
+    </script>
+
+    
+    
+</body>
+</html>
